@@ -1,0 +1,3 @@
+import _startframe_
+from frameapi_famesection import frameapi_famesection
+frameapi_startframelist = frameapi_famesection(_startframe_.list_of_pythonscriptclass)
