@@ -1,0 +1,16 @@
+import dataclassinfo
+import _start_frame
+import _midde_frame
+import _end_frame
+#trying out dop insted of oop (for the game engine, but it is not working out so well, so i am going to switch back to oop, 
+# but i will keep the dop code here for reference)
+#left the peratheses on top because what the ai wrote was actualy funny so there you go
+class game:
+    def __init__(self):
+        self.dataclassinfo = dataclassinfo.dataclassinfo()
+        self.start_frame = _start_frame.start_frame(self.dataclassinfo.startframe_code_run)
+        self.end_frame = _end_frame.end_frame(self.dataclassinfo.end_frame)
+    def run(self):
+        self.start_frame.run()
+        self.end_frame.run()
+        

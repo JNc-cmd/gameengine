@@ -1,5 +1,7 @@
-import frameapi
-run = True
-while run == True:
-    frameapi.frameapi_startframelist.run()
+import game as game
+import global_varibles 
+global_varibles.run = True
+while global_varibles.run == True:
+    game.frameapi_startframelist.run()
+    
         
