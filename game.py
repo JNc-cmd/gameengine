@@ -7,10 +7,10 @@ import _end_frame
 #left the peratheses on top because what the ai wrote was actualy funny so there you go
 class game:
     def __init__(self):
-        self.dataclassinfo = frameclassinfo.dataclassinfo()
-        self.start_frame = _start_frame.start_frame(self.dataclassinfo.startframe_code_run)
-        self.middle_frame = _middle_frame.middle_frame(self.dataclassinfo.middle_frames)
-        self.end_frame = _end_frame.end_frame(self.dataclassinfo.end_frame)
+        self.frameclassinfo = frameclassinfo.frameclassinfo()
+        self.start_frame = _start_frame.start_frame(self.frameclassinfo.startframe_code_run)
+        self.middle_frame = _middle_frame.middle_frame(self.frameclassinfo.middle_frames)
+        self.end_frame = _end_frame.end_frame(self.frameclassinfo.end_frame)
     def run(self):
         self.start_frame.run()
         self.middle_frame.run()

@@ -4,6 +4,7 @@ class entity_manager:
         self.name = name
         self.entities = entitys
     def run_entitys(self):
-        for entity in self.entities:
-            entity.run_systems()
+        if self.entities:
+            for entity in self.entities:
+                entity.run_systems()
     
