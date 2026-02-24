@@ -4,4 +4,3 @@ class main:
     def run(self):
         if self.data_class_info:
             self.data_class_info.player_position[0] += 1
-            print(self.data_class_info.player_position)

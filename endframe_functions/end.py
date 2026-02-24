@@ -1,3 +1,5 @@
+import global_varibles
 class main:
-    def run():
-        print("end frame")
+    def run(pgd):
+        pgd.clock.tick(global_varibles.fps)
+        pgd.pygame.display.update()
