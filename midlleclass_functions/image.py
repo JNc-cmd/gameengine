@@ -3,4 +3,5 @@ class main:
         self.data_class_info = data_class_info
     def run(self):
         if self.data_class_info:
-            self.data_class_info.pgd.display.blit(self.data_class_info.player_images["image_0"], self.data_class_info.player_position)
+            self.data_class_info.player_position[0] += self.data_class_info.velocityxy[0]
+            self.data_class_info.player_position[1] += self.data_class_info.velocityxy[1]
